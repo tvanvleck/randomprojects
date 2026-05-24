@@ -234,67 +234,67 @@
   </div>
 
   <div class="footer">
-    Stats shown are career per-game averages and may be approximate for active players.
+    PPG/RPG/APG/SPG/BPG are career per-game averages; figures are approximate for active players. "—" means steals/blocks weren't tracked in that player's era.
   </div>
 
 <script>
 const PLAYERS = [
-  { name:"Michael Jordan", college:"North Carolina", year:1984, pick:3, pos:"SG", ppg:30.1, rpg:6.2, apg:5.3, titles:6, mvp:5, allstar:14 },
-  { name:"LeBron James", college:"None (High School)", year:2003, pick:1, pos:"SF", ppg:27.1, rpg:7.5, apg:7.4, titles:4, mvp:4, allstar:20 },
-  { name:"Kobe Bryant", college:"None (High School)", year:1996, pick:13, pos:"SG", ppg:25.0, rpg:5.2, apg:4.7, titles:5, mvp:1, allstar:18 },
-  { name:"Magic Johnson", college:"Michigan State", year:1979, pick:1, pos:"PG", ppg:19.5, rpg:7.2, apg:11.2, titles:5, mvp:3, allstar:12 },
-  { name:"Larry Bird", college:"Indiana State", year:1978, pick:6, pos:"SF", ppg:24.3, rpg:10.0, apg:6.3, titles:3, mvp:3, allstar:12 },
-  { name:"Tim Duncan", college:"Wake Forest", year:1997, pick:1, pos:"PF", ppg:19.0, rpg:10.8, apg:3.0, titles:5, mvp:2, allstar:15 },
-  { name:"Shaquille O'Neal", college:"LSU", year:1992, pick:1, pos:"C", ppg:23.7, rpg:10.9, apg:2.5, titles:4, mvp:1, allstar:15 },
-  { name:"Kevin Durant", college:"Texas", year:2007, pick:2, pos:"SF", ppg:27.3, rpg:7.0, apg:4.4, titles:2, mvp:1, allstar:14 },
-  { name:"Stephen Curry", college:"Davidson", year:2009, pick:7, pos:"PG", ppg:24.8, rpg:4.7, apg:6.4, titles:4, mvp:2, allstar:10 },
-  { name:"Dirk Nowitzki", college:"None (Germany)", year:1998, pick:9, pos:"PF", ppg:20.7, rpg:7.5, apg:2.4, titles:1, mvp:1, allstar:14 },
-  { name:"Hakeem Olajuwon", college:"Houston", year:1984, pick:1, pos:"C", ppg:21.8, rpg:11.1, apg:2.5, titles:2, mvp:1, allstar:12 },
-  { name:"Kareem Abdul-Jabbar", college:"UCLA", year:1969, pick:1, pos:"C", ppg:24.6, rpg:11.2, apg:3.6, titles:6, mvp:6, allstar:19 },
-  { name:"Wilt Chamberlain", college:"Kansas", year:1959, pick:1, pos:"C", ppg:30.1, rpg:22.9, apg:4.4, titles:2, mvp:4, allstar:13 },
-  { name:"Bill Russell", college:"San Francisco", year:1956, pick:2, pos:"C", ppg:15.1, rpg:22.5, apg:4.3, titles:11, mvp:5, allstar:12 },
-  { name:"Karl Malone", college:"Louisiana Tech", year:1985, pick:13, pos:"PF", ppg:25.0, rpg:10.1, apg:3.6, titles:0, mvp:2, allstar:14 },
-  { name:"John Stockton", college:"Gonzaga", year:1984, pick:16, pos:"PG", ppg:13.1, rpg:2.7, apg:10.5, titles:0, mvp:0, allstar:10 },
-  { name:"Charles Barkley", college:"Auburn", year:1984, pick:5, pos:"PF", ppg:22.1, rpg:11.7, apg:3.9, titles:0, mvp:1, allstar:11 },
-  { name:"Allen Iverson", college:"Georgetown", year:1996, pick:1, pos:"PG", ppg:26.7, rpg:3.7, apg:6.2, titles:0, mvp:1, allstar:11 },
-  { name:"Dwyane Wade", college:"Marquette", year:2003, pick:5, pos:"SG", ppg:22.0, rpg:4.7, apg:5.4, titles:3, mvp:0, allstar:13 },
-  { name:"Dwight Howard", college:"None (High School)", year:2004, pick:1, pos:"C", ppg:15.7, rpg:11.8, apg:1.3, titles:1, mvp:0, allstar:8 },
-  { name:"Chris Paul", college:"Wake Forest", year:2005, pick:4, pos:"PG", ppg:17.9, rpg:4.5, apg:9.4, titles:0, mvp:0, allstar:12 },
-  { name:"Russell Westbrook", college:"UCLA", year:2008, pick:4, pos:"PG", ppg:21.7, rpg:7.0, apg:8.0, titles:0, mvp:1, allstar:9 },
-  { name:"James Harden", college:"Arizona State", year:2009, pick:3, pos:"SG", ppg:24.0, rpg:5.6, apg:7.0, titles:0, mvp:1, allstar:11 },
-  { name:"Kevin Garnett", college:"None (High School)", year:1995, pick:5, pos:"PF", ppg:17.8, rpg:10.0, apg:3.7, titles:1, mvp:1, allstar:15 },
-  { name:"Kawhi Leonard", college:"San Diego State", year:2011, pick:15, pos:"SF", ppg:20.0, rpg:6.4, apg:3.0, titles:2, mvp:0, allstar:6 },
-  { name:"Giannis Antetokounmpo", college:"None (Greece)", year:2013, pick:15, pos:"PF", ppg:23.5, rpg:9.8, apg:4.8, titles:1, mvp:2, allstar:9 },
-  { name:"Anthony Davis", college:"Kentucky", year:2012, pick:1, pos:"PF", ppg:24.0, rpg:10.4, apg:2.5, titles:1, mvp:0, allstar:9 },
-  { name:"Damian Lillard", college:"Weber State", year:2012, pick:6, pos:"PG", ppg:25.1, rpg:4.2, apg:6.7, titles:0, mvp:0, allstar:8 },
-  { name:"Nikola Jokic", college:"None (Serbia)", year:2014, pick:41, pos:"C", ppg:21.0, rpg:11.0, apg:7.0, titles:1, mvp:3, allstar:7 },
-  { name:"Carmelo Anthony", college:"Syracuse", year:2003, pick:3, pos:"SF", ppg:22.5, rpg:6.2, apg:2.7, titles:0, mvp:0, allstar:10 },
-  { name:"Vince Carter", college:"North Carolina", year:1998, pick:5, pos:"SG", ppg:16.7, rpg:4.3, apg:3.1, titles:0, mvp:0, allstar:8 },
-  { name:"Tracy McGrady", college:"None (High School)", year:1997, pick:9, pos:"SG", ppg:19.6, rpg:5.6, apg:4.4, titles:0, mvp:0, allstar:7 },
-  { name:"Paul Pierce", college:"Kansas", year:1998, pick:10, pos:"SF", ppg:19.7, rpg:5.6, apg:3.5, titles:1, mvp:0, allstar:10 },
-  { name:"Scottie Pippen", college:"Central Arkansas", year:1987, pick:5, pos:"SF", ppg:16.1, rpg:6.4, apg:5.2, titles:6, mvp:0, allstar:7 },
-  { name:"Patrick Ewing", college:"Georgetown", year:1985, pick:1, pos:"C", ppg:21.0, rpg:9.8, apg:1.9, titles:0, mvp:0, allstar:11 },
-  { name:"David Robinson", college:"Navy", year:1987, pick:1, pos:"C", ppg:21.1, rpg:10.6, apg:2.5, titles:2, mvp:1, allstar:10 },
-  { name:"Reggie Miller", college:"UCLA", year:1987, pick:11, pos:"SG", ppg:18.2, rpg:3.0, apg:3.0, titles:0, mvp:0, allstar:5 },
-  { name:"Ray Allen", college:"UConn", year:1996, pick:5, pos:"SG", ppg:18.9, rpg:4.1, apg:3.4, titles:2, mvp:0, allstar:10 },
-  { name:"Steve Nash", college:"Santa Clara", year:1996, pick:15, pos:"PG", ppg:14.3, rpg:3.0, apg:8.5, titles:0, mvp:2, allstar:8 },
-  { name:"Jason Kidd", college:"California", year:1994, pick:2, pos:"PG", ppg:12.6, rpg:6.3, apg:8.7, titles:1, mvp:0, allstar:10 },
-  { name:"Gary Payton", college:"Oregon State", year:1990, pick:2, pos:"PG", ppg:16.3, rpg:3.9, apg:6.7, titles:1, mvp:0, allstar:9 },
-  { name:"Pau Gasol", college:"None (Spain)", year:2001, pick:3, pos:"PF", ppg:17.0, rpg:9.2, apg:3.2, titles:2, mvp:0, allstar:6 },
-  { name:"Tony Parker", college:"None (France)", year:2001, pick:28, pos:"PG", ppg:15.5, rpg:2.7, apg:5.6, titles:4, mvp:0, allstar:6 },
-  { name:"Manu Ginobili", college:"None (Argentina)", year:1999, pick:57, pos:"SG", ppg:13.3, rpg:3.5, apg:3.8, titles:4, mvp:0, allstar:2 },
-  { name:"Klay Thompson", college:"Washington State", year:2011, pick:11, pos:"SG", ppg:19.6, rpg:3.5, apg:2.3, titles:4, mvp:0, allstar:5 },
-  { name:"Jimmy Butler", college:"Marquette", year:2011, pick:30, pos:"SF", ppg:18.0, rpg:5.3, apg:4.2, titles:0, mvp:0, allstar:6 },
-  { name:"Luka Doncic", college:"None (Slovenia)", year:2018, pick:3, pos:"PG", ppg:28.6, rpg:8.7, apg:8.3, titles:0, mvp:0, allstar:5 },
-  { name:"Jayson Tatum", college:"Duke", year:2017, pick:3, pos:"SF", ppg:23.3, rpg:7.0, apg:3.6, titles:1, mvp:0, allstar:5 },
-  { name:"Joel Embiid", college:"Kansas", year:2014, pick:3, pos:"C", ppg:27.5, rpg:11.2, apg:3.6, titles:0, mvp:1, allstar:7 },
-  { name:"Ja Morant", college:"Murray State", year:2019, pick:2, pos:"PG", ppg:22.5, rpg:4.5, apg:7.5, titles:0, mvp:0, allstar:2 },
-  { name:"Zion Williamson", college:"Duke", year:2019, pick:1, pos:"PF", ppg:24.0, rpg:6.5, apg:4.0, titles:0, mvp:0, allstar:2 },
-  { name:"Trae Young", college:"Oklahoma", year:2018, pick:5, pos:"PG", ppg:25.5, rpg:3.0, apg:9.5, titles:0, mvp:0, allstar:3 },
-  { name:"Devin Booker", college:"Kentucky", year:2015, pick:13, pos:"SG", ppg:24.0, rpg:4.0, apg:5.0, titles:0, mvp:0, allstar:4 },
-  { name:"Isiah Thomas", college:"Indiana", year:1981, pick:2, pos:"PG", ppg:19.2, rpg:3.6, apg:9.3, titles:2, mvp:0, allstar:12 },
-  { name:"Dominique Wilkins", college:"Georgia", year:1982, pick:3, pos:"SF", ppg:24.8, rpg:6.7, apg:2.5, titles:0, mvp:0, allstar:9 },
-  { name:"Clyde Drexler", college:"Houston", year:1983, pick:14, pos:"SG", ppg:20.4, rpg:6.1, apg:5.6, titles:1, mvp:0, allstar:10 }
+  { name:"Michael Jordan", college:"North Carolina", year:1984, pick:3, pos:"SG", ppg:30.1, rpg:6.2, apg:5.3, spg:2.3, bpg:0.8, seasons:15, titles:6, mvp:5, allstar:14 },
+  { name:"LeBron James", college:"None (High School)", year:2003, pick:1, pos:"SF", ppg:27.1, rpg:7.5, apg:7.4, spg:1.5, bpg:0.7, seasons:22, titles:4, mvp:4, allstar:20 },
+  { name:"Kobe Bryant", college:"None (High School)", year:1996, pick:13, pos:"SG", ppg:25.0, rpg:5.2, apg:4.7, spg:1.4, bpg:0.5, seasons:20, titles:5, mvp:1, allstar:18 },
+  { name:"Magic Johnson", college:"Michigan State", year:1979, pick:1, pos:"PG", ppg:19.5, rpg:7.2, apg:11.2, spg:1.9, bpg:0.4, seasons:13, titles:5, mvp:3, allstar:12 },
+  { name:"Larry Bird", college:"Indiana State", year:1978, pick:6, pos:"SF", ppg:24.3, rpg:10.0, apg:6.3, spg:1.7, bpg:0.8, seasons:13, titles:3, mvp:3, allstar:12 },
+  { name:"Tim Duncan", college:"Wake Forest", year:1997, pick:1, pos:"PF", ppg:19.0, rpg:10.8, apg:3.0, spg:0.7, bpg:2.2, seasons:19, titles:5, mvp:2, allstar:15 },
+  { name:"Shaquille O'Neal", college:"LSU", year:1992, pick:1, pos:"C", ppg:23.7, rpg:10.9, apg:2.5, spg:0.6, bpg:2.3, seasons:19, titles:4, mvp:1, allstar:15 },
+  { name:"Kevin Durant", college:"Texas", year:2007, pick:2, pos:"SF", ppg:27.3, rpg:7.0, apg:4.4, spg:1.1, bpg:1.1, seasons:17, titles:2, mvp:1, allstar:14 },
+  { name:"Stephen Curry", college:"Davidson", year:2009, pick:7, pos:"PG", ppg:24.8, rpg:4.7, apg:6.4, spg:1.5, bpg:0.2, seasons:16, titles:4, mvp:2, allstar:10 },
+  { name:"Dirk Nowitzki", college:"None (Germany)", year:1998, pick:9, pos:"PF", ppg:20.7, rpg:7.5, apg:2.4, spg:0.8, bpg:0.8, seasons:21, titles:1, mvp:1, allstar:14 },
+  { name:"Hakeem Olajuwon", college:"Houston", year:1984, pick:1, pos:"C", ppg:21.8, rpg:11.1, apg:2.5, spg:1.7, bpg:3.1, seasons:18, titles:2, mvp:1, allstar:12 },
+  { name:"Kareem Abdul-Jabbar", college:"UCLA", year:1969, pick:1, pos:"C", ppg:24.6, rpg:11.2, apg:3.6, spg:0.9, bpg:2.6, seasons:20, titles:6, mvp:6, allstar:19 },
+  { name:"Wilt Chamberlain", college:"Kansas", year:1959, pick:1, pos:"C", ppg:30.1, rpg:22.9, apg:4.4, spg:null, bpg:null, seasons:14, titles:2, mvp:4, allstar:13 },
+  { name:"Bill Russell", college:"San Francisco", year:1956, pick:2, pos:"C", ppg:15.1, rpg:22.5, apg:4.3, spg:null, bpg:null, seasons:13, titles:11, mvp:5, allstar:12 },
+  { name:"Karl Malone", college:"Louisiana Tech", year:1985, pick:13, pos:"PF", ppg:25.0, rpg:10.1, apg:3.6, spg:1.4, bpg:0.8, seasons:19, titles:0, mvp:2, allstar:14 },
+  { name:"John Stockton", college:"Gonzaga", year:1984, pick:16, pos:"PG", ppg:13.1, rpg:2.7, apg:10.5, spg:2.2, bpg:0.2, seasons:19, titles:0, mvp:0, allstar:10 },
+  { name:"Charles Barkley", college:"Auburn", year:1984, pick:5, pos:"PF", ppg:22.1, rpg:11.7, apg:3.9, spg:1.5, bpg:0.8, seasons:16, titles:0, mvp:1, allstar:11 },
+  { name:"Allen Iverson", college:"Georgetown", year:1996, pick:1, pos:"PG", ppg:26.7, rpg:3.7, apg:6.2, spg:2.2, bpg:0.2, seasons:14, titles:0, mvp:1, allstar:11 },
+  { name:"Dwyane Wade", college:"Marquette", year:2003, pick:5, pos:"SG", ppg:22.0, rpg:4.7, apg:5.4, spg:1.5, bpg:0.8, seasons:16, titles:3, mvp:0, allstar:13 },
+  { name:"Dwight Howard", college:"None (High School)", year:2004, pick:1, pos:"C", ppg:15.7, rpg:11.8, apg:1.3, spg:0.9, bpg:1.8, seasons:18, titles:1, mvp:0, allstar:8 },
+  { name:"Chris Paul", college:"Wake Forest", year:2005, pick:4, pos:"PG", ppg:17.9, rpg:4.5, apg:9.4, spg:2.1, bpg:0.1, seasons:19, titles:0, mvp:0, allstar:12 },
+  { name:"Russell Westbrook", college:"UCLA", year:2008, pick:4, pos:"PG", ppg:21.7, rpg:7.0, apg:8.0, spg:1.6, bpg:0.3, seasons:17, titles:0, mvp:1, allstar:9 },
+  { name:"James Harden", college:"Arizona State", year:2009, pick:3, pos:"SG", ppg:24.0, rpg:5.6, apg:7.0, spg:1.5, bpg:0.5, seasons:16, titles:0, mvp:1, allstar:11 },
+  { name:"Kevin Garnett", college:"None (High School)", year:1995, pick:5, pos:"PF", ppg:17.8, rpg:10.0, apg:3.7, spg:1.3, bpg:1.4, seasons:21, titles:1, mvp:1, allstar:15 },
+  { name:"Kawhi Leonard", college:"San Diego State", year:2011, pick:15, pos:"SF", ppg:20.0, rpg:6.4, apg:3.0, spg:1.7, bpg:0.6, seasons:14, titles:2, mvp:0, allstar:6 },
+  { name:"Giannis Antetokounmpo", college:"None (Greece)", year:2013, pick:15, pos:"PF", ppg:23.5, rpg:9.8, apg:4.8, spg:1.1, bpg:1.2, seasons:12, titles:1, mvp:2, allstar:9 },
+  { name:"Anthony Davis", college:"Kentucky", year:2012, pick:1, pos:"PF", ppg:24.0, rpg:10.4, apg:2.5, spg:1.3, bpg:2.3, seasons:13, titles:1, mvp:0, allstar:9 },
+  { name:"Damian Lillard", college:"Weber State", year:2012, pick:6, pos:"PG", ppg:25.1, rpg:4.2, apg:6.7, spg:1.0, bpg:0.3, seasons:13, titles:0, mvp:0, allstar:8 },
+  { name:"Nikola Jokic", college:"None (Serbia)", year:2014, pick:41, pos:"C", ppg:21.0, rpg:11.0, apg:7.0, spg:1.3, bpg:0.7, seasons:10, titles:1, mvp:3, allstar:7 },
+  { name:"Carmelo Anthony", college:"Syracuse", year:2003, pick:3, pos:"SF", ppg:22.5, rpg:6.2, apg:2.7, spg:1.0, bpg:0.5, seasons:19, titles:0, mvp:0, allstar:10 },
+  { name:"Vince Carter", college:"North Carolina", year:1998, pick:5, pos:"SG", ppg:16.7, rpg:4.3, apg:3.1, spg:1.0, bpg:0.6, seasons:22, titles:0, mvp:0, allstar:8 },
+  { name:"Tracy McGrady", college:"None (High School)", year:1997, pick:9, pos:"SG", ppg:19.6, rpg:5.6, apg:4.4, spg:1.2, bpg:0.9, seasons:15, titles:0, mvp:0, allstar:7 },
+  { name:"Paul Pierce", college:"Kansas", year:1998, pick:10, pos:"SF", ppg:19.7, rpg:5.6, apg:3.5, spg:1.3, bpg:0.6, seasons:19, titles:1, mvp:0, allstar:10 },
+  { name:"Scottie Pippen", college:"Central Arkansas", year:1987, pick:5, pos:"SF", ppg:16.1, rpg:6.4, apg:5.2, spg:2.0, bpg:0.8, seasons:17, titles:6, mvp:0, allstar:7 },
+  { name:"Patrick Ewing", college:"Georgetown", year:1985, pick:1, pos:"C", ppg:21.0, rpg:9.8, apg:1.9, spg:1.0, bpg:2.4, seasons:17, titles:0, mvp:0, allstar:11 },
+  { name:"David Robinson", college:"Navy", year:1987, pick:1, pos:"C", ppg:21.1, rpg:10.6, apg:2.5, spg:1.4, bpg:3.0, seasons:14, titles:2, mvp:1, allstar:10 },
+  { name:"Reggie Miller", college:"UCLA", year:1987, pick:11, pos:"SG", ppg:18.2, rpg:3.0, apg:3.0, spg:1.1, bpg:0.2, seasons:18, titles:0, mvp:0, allstar:5 },
+  { name:"Ray Allen", college:"UConn", year:1996, pick:5, pos:"SG", ppg:18.9, rpg:4.1, apg:3.4, spg:1.1, bpg:0.2, seasons:18, titles:2, mvp:0, allstar:10 },
+  { name:"Steve Nash", college:"Santa Clara", year:1996, pick:15, pos:"PG", ppg:14.3, rpg:3.0, apg:8.5, spg:0.7, bpg:0.1, seasons:18, titles:0, mvp:2, allstar:8 },
+  { name:"Jason Kidd", college:"California", year:1994, pick:2, pos:"PG", ppg:12.6, rpg:6.3, apg:8.7, spg:1.9, bpg:0.3, seasons:19, titles:1, mvp:0, allstar:10 },
+  { name:"Gary Payton", college:"Oregon State", year:1990, pick:2, pos:"PG", ppg:16.3, rpg:3.9, apg:6.7, spg:1.8, bpg:0.2, seasons:17, titles:1, mvp:0, allstar:9 },
+  { name:"Pau Gasol", college:"None (Spain)", year:2001, pick:3, pos:"PF", ppg:17.0, rpg:9.2, apg:3.2, spg:0.5, bpg:1.6, seasons:18, titles:2, mvp:0, allstar:6 },
+  { name:"Tony Parker", college:"None (France)", year:2001, pick:28, pos:"PG", ppg:15.5, rpg:2.7, apg:5.6, spg:0.8, bpg:0.1, seasons:18, titles:4, mvp:0, allstar:6 },
+  { name:"Manu Ginobili", college:"None (Argentina)", year:1999, pick:57, pos:"SG", ppg:13.3, rpg:3.5, apg:3.8, spg:1.3, bpg:0.3, seasons:16, titles:4, mvp:0, allstar:2 },
+  { name:"Klay Thompson", college:"Washington State", year:2011, pick:11, pos:"SG", ppg:19.6, rpg:3.5, apg:2.3, spg:0.8, bpg:0.5, seasons:13, titles:4, mvp:0, allstar:5 },
+  { name:"Jimmy Butler", college:"Marquette", year:2011, pick:30, pos:"SF", ppg:18.0, rpg:5.3, apg:4.2, spg:1.6, bpg:0.5, seasons:14, titles:0, mvp:0, allstar:6 },
+  { name:"Luka Doncic", college:"None (Slovenia)", year:2018, pick:3, pos:"PG", ppg:28.6, rpg:8.7, apg:8.3, spg:1.3, bpg:0.5, seasons:8, titles:0, mvp:0, allstar:5 },
+  { name:"Jayson Tatum", college:"Duke", year:2017, pick:3, pos:"SF", ppg:23.3, rpg:7.0, apg:3.6, spg:1.0, bpg:0.6, seasons:9, titles:1, mvp:0, allstar:5 },
+  { name:"Joel Embiid", college:"Kansas", year:2014, pick:3, pos:"C", ppg:27.5, rpg:11.2, apg:3.6, spg:1.0, bpg:1.7, seasons:10, titles:0, mvp:1, allstar:7 },
+  { name:"Ja Morant", college:"Murray State", year:2019, pick:2, pos:"PG", ppg:22.5, rpg:4.5, apg:7.5, spg:0.9, bpg:0.3, seasons:7, titles:0, mvp:0, allstar:2 },
+  { name:"Zion Williamson", college:"Duke", year:2019, pick:1, pos:"PF", ppg:24.0, rpg:6.5, apg:4.0, spg:1.1, bpg:0.6, seasons:7, titles:0, mvp:0, allstar:2 },
+  { name:"Trae Young", college:"Oklahoma", year:2018, pick:5, pos:"PG", ppg:25.5, rpg:3.0, apg:9.5, spg:1.1, bpg:0.2, seasons:8, titles:0, mvp:0, allstar:3 },
+  { name:"Devin Booker", college:"Kentucky", year:2015, pick:13, pos:"SG", ppg:24.0, rpg:4.0, apg:5.0, spg:0.9, bpg:0.3, seasons:11, titles:0, mvp:0, allstar:4 },
+  { name:"Isiah Thomas", college:"Indiana", year:1981, pick:2, pos:"PG", ppg:19.2, rpg:3.6, apg:9.3, spg:1.9, bpg:0.3, seasons:13, titles:2, mvp:0, allstar:12 },
+  { name:"Dominique Wilkins", college:"Georgia", year:1982, pick:3, pos:"SF", ppg:24.8, rpg:6.7, apg:2.5, spg:1.3, bpg:0.6, seasons:15, titles:0, mvp:0, allstar:9 },
+  { name:"Clyde Drexler", college:"Houston", year:1983, pick:14, pos:"SG", ppg:20.4, rpg:6.1, apg:5.6, spg:2.0, bpg:0.7, seasons:15, titles:1, mvp:0, allstar:10 }
 ];
 
 let current = null;
@@ -321,9 +321,10 @@ function newGame() {
   $("meta").innerHTML =
     `<div class="chip"><span>Position:</span> ${current.pos}</div>` +
     `<div class="chip"><span>Draft year:</span> ${current.year}</div>` +
-    `<div class="chip"><span>Titles:</span> ${current.titles}</div>`;
+    achievementChips(current);
   $("stats").innerHTML =
-    statBox(current.ppg, "PPG") + statBox(current.rpg, "RPG") + statBox(current.apg, "APG");
+    statBox(current.ppg, "PPG") + statBox(current.rpg, "RPG") + statBox(current.apg, "APG") +
+    statBox(current.spg, "SPG") + statBox(current.bpg, "BPG") + statBox(current.seasons, "SEASONS", 0);
   $("hints").innerHTML = "";
   $("guessLog").innerHTML = "";
   $("result").className = "result";
@@ -335,8 +336,16 @@ function newGame() {
   $("guess").focus();
 }
 
-function statBox(num, lbl) {
-  return `<div class="stat"><div class="num">${num.toFixed(1)}</div><div class="lbl">${lbl}</div></div>`;
+function statBox(num, lbl, dec = 1) {
+  const display = (num === null || num === undefined) ? "—" : num.toFixed(dec);
+  return `<div class="stat"><div class="num">${display}</div><div class="lbl">${lbl}</div></div>`;
+}
+
+function achievementChips(p) {
+  let html = `<div class="chip"><span>All-Star:</span> ${p.allstar}×</div>`;
+  if (p.mvp > 0) html += `<div class="chip"><span>MVP:</span> ${p.mvp}×</div>`;
+  if (p.titles > 0) html += `<div class="chip"><span>Titles:</span> ${p.titles}×</div>`;
+  return html;
 }
 
 function renderLives() {
@@ -369,8 +378,8 @@ function submitGuess() {
   $("guess").value = "";
   renderLives();
 
-  if (guessesLeft === 2) revealHint(`Drafted #${current.pick} overall in ${current.year}.`);
-  else if (guessesLeft === 1) revealHint(`Initials: ${initials(current.name)} · ${accolades(current)}`);
+  if (guessesLeft === 2) revealHint(`Drafted #${current.pick} overall.`);
+  else if (guessesLeft === 1) revealHint(`Initials: ${initials(current.name)}`);
 
   if (guessesLeft <= 0) lose();
   else $("guess").focus();
@@ -378,13 +387,6 @@ function submitGuess() {
 
 function initials(name) {
   return name.split(" ").map(w => w[0].toUpperCase() + ".").join(" ");
-}
-
-function accolades(p) {
-  const bits = [];
-  if (p.mvp > 0) bits.push(`${p.mvp}× MVP`);
-  bits.push(`${p.allstar}× All-Star`);
-  return bits.join(" · ");
 }
 
 function revealHint(text) {
